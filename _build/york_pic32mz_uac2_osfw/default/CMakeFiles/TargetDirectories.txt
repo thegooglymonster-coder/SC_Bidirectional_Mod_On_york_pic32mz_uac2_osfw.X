@@ -1,0 +1,5 @@
+C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir
+C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_image_7vPEj4_I.dir
+C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_Bin2Hex.dir
+C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/edit_cache.dir
+C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,62 @@
+[
+{
+  "directory": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc32\\v4.35\\bin\\xc32-gcc.exe\" -DXPRJ_default=default -D__DEBUG -D__MPLAB_DEBUGGER_PK4=1 -IC:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/cmake/york_pic32mz_uac2_osfw/default/../../.. -x c -fdiagnostics-color=always -g -x c -c -mprocessor=32MZ2048EFH064 -O2 -mdfp=C:/Users/ppros/.mchp_packs/Microchip/PIC32MZ-EF_DFP/1.6.179 -o CMakeFiles\\york_pic32mz_uac2_osfw_default_default_XC32_compile.dir\\C_\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\app\\main.c.o -c C:\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\app\\main.c",
+  "file": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/app/main.c",
+  "output": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/app/main.c.o"
+},
+{
+  "directory": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc32\\v4.35\\bin\\xc32-gcc.exe\" -DXPRJ_default=default -D__DEBUG -D__MPLAB_DEBUGGER_PK4=1 -IC:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/cmake/york_pic32mz_uac2_osfw/default/../../.. -x c -fdiagnostics-color=always -g -x c -c -mprocessor=32MZ2048EFH064 -O2 -mdfp=C:/Users/ppros/.mchp_packs/Microchip/PIC32MZ-EF_DFP/1.6.179 -o CMakeFiles\\york_pic32mz_uac2_osfw_default_default_XC32_compile.dir\\C_\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\app\\system.c.o -c C:\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\app\\system.c",
+  "file": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/app/system.c",
+  "output": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/app/system.c.o"
+},
+{
+  "directory": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc32\\v4.35\\bin\\xc32-gcc.exe\" -DXPRJ_default=default -D__DEBUG -D__MPLAB_DEBUGGER_PK4=1 -IC:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/cmake/york_pic32mz_uac2_osfw/default/../../.. -x c -fdiagnostics-color=always -g -x c -c -mprocessor=32MZ2048EFH064 -O2 -mdfp=C:/Users/ppros/.mchp_packs/Microchip/PIC32MZ-EF_DFP/1.6.179 -o CMakeFiles\\york_pic32mz_uac2_osfw_default_default_XC32_compile.dir\\C_\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\clk\\clk.c.o -c C:\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\clk\\clk.c",
+  "file": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/clk/clk.c",
+  "output": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/clk/clk.c.o"
+},
+{
+  "directory": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc32\\v4.35\\bin\\xc32-gcc.exe\" -DXPRJ_default=default -D__DEBUG -D__MPLAB_DEBUGGER_PK4=1 -IC:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/cmake/york_pic32mz_uac2_osfw/default/../../.. -x c -fdiagnostics-color=always -g -x c -c -mprocessor=32MZ2048EFH064 -O2 -mdfp=C:/Users/ppros/.mchp_packs/Microchip/PIC32MZ-EF_DFP/1.6.179 -o CMakeFiles\\york_pic32mz_uac2_osfw_default_default_XC32_compile.dir\\C_\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\dma\\dma.c.o -c C:\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\dma\\dma.c",
+  "file": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/dma/dma.c",
+  "output": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/dma/dma.c.o"
+},
+{
+  "directory": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc32\\v4.35\\bin\\xc32-gcc.exe\" -DXPRJ_default=default -D__DEBUG -D__MPLAB_DEBUGGER_PK4=1 -IC:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/cmake/york_pic32mz_uac2_osfw/default/../../.. -x c -fdiagnostics-color=always -g -x c -c -mprocessor=32MZ2048EFH064 -O2 -mdfp=C:/Users/ppros/.mchp_packs/Microchip/PIC32MZ-EF_DFP/1.6.179 -o CMakeFiles\\york_pic32mz_uac2_osfw_default_default_XC32_compile.dir\\C_\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\i2s\\i2s.c.o -c C:\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\i2s\\i2s.c",
+  "file": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/i2s/i2s.c",
+  "output": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/i2s/i2s.c.o"
+},
+{
+  "directory": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc32\\v4.35\\bin\\xc32-gcc.exe\" -DXPRJ_default=default -D__DEBUG -D__MPLAB_DEBUGGER_PK4=1 -IC:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/cmake/york_pic32mz_uac2_osfw/default/../../.. -x c -fdiagnostics-color=always -g -x c -c -mprocessor=32MZ2048EFH064 -O2 -mdfp=C:/Users/ppros/.mchp_packs/Microchip/PIC32MZ-EF_DFP/1.6.179 -o CMakeFiles\\york_pic32mz_uac2_osfw_default_default_XC32_compile.dir\\C_\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\port\\port.c.o -c C:\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\port\\port.c",
+  "file": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/port/port.c",
+  "output": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/port/port.c.o"
+},
+{
+  "directory": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc32\\v4.35\\bin\\xc32-gcc.exe\" -DXPRJ_default=default -D__DEBUG -D__MPLAB_DEBUGGER_PK4=1 -IC:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/cmake/york_pic32mz_uac2_osfw/default/../../.. -x c -fdiagnostics-color=always -g -x c -c -mprocessor=32MZ2048EFH064 -O2 -mdfp=C:/Users/ppros/.mchp_packs/Microchip/PIC32MZ-EF_DFP/1.6.179 -o CMakeFiles\\york_pic32mz_uac2_osfw_default_default_XC32_compile.dir\\C_\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\tmr\\tmr.c.o -c C:\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\tmr\\tmr.c",
+  "file": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/tmr/tmr.c",
+  "output": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/tmr/tmr.c.o"
+},
+{
+  "directory": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc32\\v4.35\\bin\\xc32-gcc.exe\" -DXPRJ_default=default -D__DEBUG -D__MPLAB_DEBUGGER_PK4=1 -IC:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/cmake/york_pic32mz_uac2_osfw/default/../../.. -x c -fdiagnostics-color=always -g -x c -c -mprocessor=32MZ2048EFH064 -O2 -mdfp=C:/Users/ppros/.mchp_packs/Microchip/PIC32MZ-EF_DFP/1.6.179 -o CMakeFiles\\york_pic32mz_uac2_osfw_default_default_XC32_compile.dir\\C_\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\usb\\usb_LL.c.o -c C:\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\usb\\usb_LL.c",
+  "file": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_LL.c",
+  "output": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_LL.c.o"
+},
+{
+  "directory": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc32\\v4.35\\bin\\xc32-gcc.exe\" -DXPRJ_default=default -D__DEBUG -D__MPLAB_DEBUGGER_PK4=1 -IC:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/cmake/york_pic32mz_uac2_osfw/default/../../.. -x c -fdiagnostics-color=always -g -x c -c -mprocessor=32MZ2048EFH064 -O2 -mdfp=C:/Users/ppros/.mchp_packs/Microchip/PIC32MZ-EF_DFP/1.6.179 -o CMakeFiles\\york_pic32mz_uac2_osfw_default_default_XC32_compile.dir\\C_\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\usb\\usb_PL.c.o -c C:\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\usb\\usb_PL.c",
+  "file": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_PL.c",
+  "output": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_PL.c.o"
+},
+{
+  "directory": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc32\\v4.35\\bin\\xc32-gcc.exe\" -DXPRJ_default=default -D__DEBUG -D__MPLAB_DEBUGGER_PK4=1 -IC:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/cmake/york_pic32mz_uac2_osfw/default/../../.. -x c -fdiagnostics-color=always -g -x c -c -mprocessor=32MZ2048EFH064 -O2 -mdfp=C:/Users/ppros/.mchp_packs/Microchip/PIC32MZ-EF_DFP/1.6.179 -o CMakeFiles\\york_pic32mz_uac2_osfw_default_default_XC32_compile.dir\\be2919de1f0712de7722cd47436eb623\\src\\drivers\\usb\\usb_descriptors.c.o -c C:\\Microchip_Projects\\York_pic32\\york_pic32mz_uac2_osfw.X\\src\\drivers\\usb\\usb_descriptors.c",
+  "file": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_descriptors.c",
+  "output": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o"
+}
+]

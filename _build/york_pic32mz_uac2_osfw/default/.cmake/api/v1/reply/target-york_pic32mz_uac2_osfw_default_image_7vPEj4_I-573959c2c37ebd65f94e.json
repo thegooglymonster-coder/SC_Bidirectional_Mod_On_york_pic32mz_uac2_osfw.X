@@ -1,0 +1,269 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "default.elf"
+		}
+	],
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"include",
+			"target_link_options",
+			"york_pic32mz_uac2_osfw_default_link_rule",
+			"add_custom_command",
+			"target_compile_definitions"
+		],
+		"files" : 
+		[
+			".generated/main.cmake",
+			"CMakeLists.txt",
+			".generated/rule.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 15,
+				"parent" : 0
+			},
+			{
+				"file" : 0,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 65,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 75,
+				"parent" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 91,
+				"parent" : 4
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 80,
+				"parent" : 2
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 92,
+				"parent" : 4
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 11
+	},
+	"dependencies" : 
+	[
+		{
+			"id" : "york_pic32mz_uac2_osfw_default_default_XC32_compile::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "york_pic32mz_uac2_osfw_default_image_7vPEj4_I::@6890427a1f51a3e7e1df",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"backtrace" : 5,
+				"fragment" : "-g",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-mdebugger",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-mprocessor=32MZ2048EFH064",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-mreserve=data@0x0:0x37f",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-Wl,--defsym=__MPLAB_BUILD=1,--defsym=__MPLAB_DEBUG=1,--defsym=__DEBUG=1,--defsym=_min_heap_size=4096,--no-code-in-dinit,--no-dinit-in-serial-mem,-LC:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/cmake/york_pic32mz_uac2_osfw/default/../../..,-Map=mem.map,--memorysummary,memoryfile.xml",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "-mdfp=C:/Users/ppros/.mchp_packs/Microchip/PIC32MZ-EF_DFP/1.6.179",
+				"role" : "flags"
+			}
+		],
+		"language" : "C"
+	},
+	"name" : "york_pic32mz_uac2_osfw_default_image_7vPEj4_I",
+	"nameOnDisk" : "default.elf",
+	"objectDependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "york_pic32mz_uac2_osfw_default_default_XC32_compile::@6890427a1f51a3e7e1df"
+		}
+	],
+	"orderDependencies" : 
+	[
+		{
+			"backtrace" : 6,
+			"id" : "york_pic32mz_uac2_osfw_default_image_7vPEj4_I::@6890427a1f51a3e7e1df"
+		},
+		{
+			"id" : "york_pic32mz_uac2_osfw_default_default_XC32_compile::@6890427a1f51a3e7e1df"
+		}
+	],
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Object Libraries",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 3,
+			"backtraces" : 
+			[
+				3
+			],
+			"isGenerated" : true,
+			"path" : "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/app/main.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"backtraces" : 
+			[
+				3
+			],
+			"isGenerated" : true,
+			"path" : "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/app/system.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"backtraces" : 
+			[
+				3
+			],
+			"isGenerated" : true,
+			"path" : "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/clk/clk.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"backtraces" : 
+			[
+				3
+			],
+			"isGenerated" : true,
+			"path" : "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/dma/dma.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"backtraces" : 
+			[
+				3
+			],
+			"isGenerated" : true,
+			"path" : "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/i2s/i2s.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"backtraces" : 
+			[
+				3
+			],
+			"isGenerated" : true,
+			"path" : "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/port/port.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"backtraces" : 
+			[
+				3
+			],
+			"isGenerated" : true,
+			"path" : "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/tmr/tmr.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"backtraces" : 
+			[
+				3
+			],
+			"isGenerated" : true,
+			"path" : "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_LL.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"backtraces" : 
+			[
+				3
+			],
+			"isGenerated" : true,
+			"path" : "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_PL.c.o",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"backtraces" : 
+			[
+				3
+			],
+			"isGenerated" : true,
+			"path" : "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

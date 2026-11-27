@@ -1,0 +1,16 @@
+# ninja log v7
+18	664	8174737660843717	CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/app/main.c.o	efcc92f599d43415
+28	724	8174737660948801	CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/clk/clk.c.o	22d1afdf47ab3486
+34	785	8174737661008797	CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/dma/dma.c.o	67426c65f1346a6b
+53	665	8174737661188802	CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_LL.c.o	746368cfe3e2f0f9
+24	793	8174737660908799	CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/app/system.c.o	ce7f82b1d48a4762
+47	785	8174737661128805	CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/tmr/tmr.c.o	8a456b3cf6948835
+41	665	8174737661078801	CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/port/port.c.o	c7f8e90d1f946fd4
+57	1051	8174737661228775	CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_PL.c.o	1e642a8cd335c033
+38	600	8174737661048810	CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/i2s/i2s.c.o	91cfc98aec418aef
+61	834	8174737661278803	CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o	52fefda1fd163ae9
+1051	2339	8174737680673810	default.elf	6c94e520d2aa2aa
+1051	2339	8174737680673810	C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/out/york_pic32mz_uac2_osfw/default.elf	6c94e520d2aa2aa
+2339	2389	8174737684054890	CMakeFiles/york_pic32mz_uac2_osfw_default_Bin2Hex	e6143a68ba31b778
+2339	2389	8174737684054890	C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/out/york_pic32mz_uac2_osfw/default.hex	e6143a68ba31b778
+2339	2389	8174737684054890	C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/_build/york_pic32mz_uac2_osfw/default/CMakeFiles/york_pic32mz_uac2_osfw_default_Bin2Hex	e6143a68ba31b778

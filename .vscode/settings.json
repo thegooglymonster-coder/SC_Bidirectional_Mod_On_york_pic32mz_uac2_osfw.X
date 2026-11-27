@@ -1,0 +1,4 @@
+{
+    "cmake.sourceDirectory": "C:/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/cmake/york_pic32mz_uac2_osfw/default",
+    "mplab.clangd.compileCommandsDir": "${workspaceFolder}/_build/york_pic32mz_uac2_osfw/default"
+}
