@@ -3535,7 +3535,7 @@ c:/microchip_projects/york_pic32/york_pic32mz_uac2_osfw.x/src/drivers/usb/usb_pl
                 tUsbControlStatus.adr_pending = true;
 9d001954:	1000fec5 	b	9d00146c <USB_Interrupt+0x160>
 9d001958:	a0470002 	sb	a3,2(v0)
-usb_PL_Ep5QueueSilence():
+usb_PL_Ep5QueueInput():
 c:/microchip_projects/york_pic32/york_pic32mz_uac2_osfw.x/src/drivers/usb/usb_pl.c:115
     uint16_t words = usb_PL_InputPacketBytes(&ep5Phase, ep5SampleRate) / sizeof(uint32_t);
 9d00195c:	8f868014 	lw	a2,-32748(gp)
@@ -3551,7 +3551,7 @@ c:/microchip_projects/york_pic32/york_pic32mz_uac2_osfw.x/src/drivers/usb/usb_pl
 9d00196c:	3c021062 	lui	v0,0x1062
 9d001970:	24424dd3 	addiu	v0,v0,19923
 9d001974:	00c20019 	multu	a2,v0
-usb_PL_Ep5QueueSilence():
+usb_PL_Ep5QueueInput():
 c:/microchip_projects/york_pic32/york_pic32mz_uac2_osfw.x/src/drivers/usb/usb_pl.c:116
     while (words--)
 9d001978:	3405ffff 	li	a1,0xffff
@@ -3563,27 +3563,27 @@ c:/microchip_projects/york_pic32/york_pic32mz_uac2_osfw.x/src/drivers/usb/usb_pl
 9d001988:	00822023 	subu	a0,a0,v0
 9d00198c:	00042080 	sll	a0,a0,0x2
 9d001990:	00822021 	addu	a0,a0,v0
-usb_PL_Ep5QueueSilence():
+usb_PL_Ep5QueueInput():
 c:/microchip_projects/york_pic32/york_pic32mz_uac2_osfw.x/src/drivers/usb/usb_pl.c:115
     uint16_t words = usb_PL_InputPacketBytes(&ep5Phase, ep5SampleRate) / sizeof(uint32_t);
 9d001994:	00021040 	sll	v0,v0,0x1
 usb_PL_InputPacketBytes():
 c:/microchip_projects/york_pic32/york_pic32mz_uac2_osfw.x/src/drivers/usb/usb_pl.h:145
 9d001998:	00042180 	sll	a0,a0,0x6
-usb_PL_Ep5QueueSilence():
+usb_PL_Ep5QueueInput():
 c:/microchip_projects/york_pic32/york_pic32mz_uac2_osfw.x/src/drivers/usb/usb_pl.c:115
 9d00199c:	30433ffe 	andi	v1,v0,0x3ffe
 usb_PL_InputPacketBytes():
 c:/microchip_projects/york_pic32/york_pic32mz_uac2_osfw.x/src/drivers/usb/usb_pl.h:145
 9d0019a0:	00c42023 	subu	a0,a2,a0
-usb_PL_Ep5QueueSilence():
+usb_PL_Ep5QueueInput():
 c:/microchip_projects/york_pic32/york_pic32mz_uac2_osfw.x/src/drivers/usb/usb_pl.c:116
     while (words--)
 9d0019a4:	2462ffff 	addiu	v0,v1,-1
 usb_PL_InputPacketBytes():
 c:/microchip_projects/york_pic32/york_pic32mz_uac2_osfw.x/src/drivers/usb/usb_pl.h:145
 9d0019a8:	af84809c 	sw	a0,-32612(gp)
-usb_PL_Ep5QueueSilence():
+usb_PL_Ep5QueueInput():
 c:/microchip_projects/york_pic32/york_pic32mz_uac2_osfw.x/src/drivers/usb/usb_pl.c:116
 9d0019ac:	1060ff78 	beqz	v1,9d001790 <USB_Interrupt+0x484>
 9d0019b0:	3042ffff 	andi	v0,v0,0xffff

@@ -3,27 +3,27 @@ Archive member included to satisfy reference by file (symbol)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(memset.o)
                               CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_PL.c.o (memset)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
-                              C:\Users\ppros\AppData\Local\Temp\ccqd396E.o (_bootstrap_exception_handler)
+                              C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o (_bootstrap_exception_handler)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
-                              C:\Users\ppros\AppData\Local\Temp\ccqd396E.o (_on_reset)
+                              C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o (_on_reset)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
-                              C:\Users\ppros\AppData\Local\Temp\ccqd396E.o (_on_bootstrap)
+                              C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o (_on_bootstrap)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-nmi-handler.o)
-                              C:\Users\ppros\AppData\Local\Temp\ccqd396E.o (_nmi_handler)
+                              C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o (_nmi_handler)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_data_init_core.o)
-                              C:\Users\ppros\AppData\Local\Temp\ccqd396E.o (__pic32_data_init)
+                              C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o (__pic32_data_init)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_cache.o)
-                              C:\Users\ppros\AppData\Local\Temp\ccqd396E.o (__pic32_init_cache)
+                              C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o (__pic32_init_cache)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(pic32_init_tlb_ebi_sqi.o)
-                              C:\Users\ppros\AppData\Local\Temp\ccqd396E.o (__pic32_tlb_init_ebi_sqi)
+                              C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o (__pic32_tlb_init_ebi_sqi)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o)
-                              C:\Users\ppros\AppData\Local\Temp\ccqd396E.o (_general_exception_context)
+                              C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o (_general_exception_context)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(cache-err-exception.o)
-                              C:\Users\ppros\AppData\Local\Temp\ccqd396E.o (_cache_err_exception_context)
+                              C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o (_cache_err_exception_context)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(simple-tlb-refill-exception.o)
-                              C:\Users\ppros\AppData\Local\Temp\ccqd396E.o (_simple_tlb_refill_exception_context)
+                              C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o (_simple_tlb_refill_exception_context)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(defaultinterrupt.o)
-                              C:\Users\ppros\AppData\Local\Temp\cctEj4LK.o (_DefaultInterrupt)
+                              C:\Users\ppros\AppData\Local\Temp\ccrM05oH.o (_DefaultInterrupt)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-general-exception-handler.o)
                               c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(general-exception.o) (_general_exception_handler)
 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-cache-err-exception-handler.o)
@@ -149,9 +149,9 @@ Microchip PIC32 Memory-Usage Report By Module
         1088           0           0        1088         440    data_init                                    data_init
          716           0           4         720         2d0    tmr.c.o                                      CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/tmr/tmr.c.o
          692           0           0         692         2b4    port.c.o                                     CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/port/port.c.o
-           0         668           0         668         29c    ccAN2t5R.o                                   C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+           0         668           0         668         29c    ccYKMBy7.o                                   C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
          536          36           0         572         23c    pic32_init_cache.o                           libpic32.a
-         556           0           0         556         22c    ccqd396E.o                                   C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+         556           0           0         556         22c    ccWmpIYD.o                                   C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
          232           0           0         232          e8    clk.c.o                                      CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/clk/clk.c.o
          220           0           0         220          dc    general-exception.o                          libpic32.a
          216           0           0         216          d8    simple-tlb-refill-exception.o                libpic32.a
@@ -215,19 +215,19 @@ Discarded input sections
  .reginfo       0x0000000000000000       0x18 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o
  .MIPS.abiflags
                 0x0000000000000000       0x18 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o
- .reginfo       0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+ .reginfo       0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
  .MIPS.abiflags
-                0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
- .reginfo       0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccdNMy47.o
+                0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
+ .reginfo       0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccpOMubK.o
  .MIPS.abiflags
-                0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccdNMy47.o
- .reginfo       0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccpOMubK.o
+ .reginfo       0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
  .MIPS.abiflags
-                0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
- .reginfo       0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\cctEj4LK.o
+                0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
+ .reginfo       0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccrM05oH.o
  .MIPS.abiflags
-                0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\cctEj4LK.o
- .discard       0x0000000000000000        0x4 C:\Users\ppros\AppData\Local\Temp\cctEj4LK.o
+                0x0000000000000000       0x18 C:\Users\ppros\AppData\Local\Temp\ccrM05oH.o
+ .discard       0x0000000000000000        0x4 C:\Users\ppros\AppData\Local\Temp\ccrM05oH.o
  .reginfo       0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
  .MIPS.abiflags
                 0x0000000000000000       0x18 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
@@ -552,10 +552,10 @@ LOAD CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Micro
 LOAD CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_LL.c.o
 LOAD CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_PL.c.o
 LOAD CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o
-LOAD C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
-LOAD C:\Users\ppros\AppData\Local\Temp\ccdNMy47.o
-LOAD C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
-LOAD C:\Users\ppros\AppData\Local\Temp\cctEj4LK.o
+LOAD C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
+LOAD C:\Users\ppros\AppData\Local\Temp\ccpOMubK.o
+LOAD C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
+LOAD C:\Users\ppros\AppData\Local\Temp\ccrM05oH.o
 LOAD c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
 LOAD c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/fpu64\libgcc.a
 START GROUP
@@ -1015,16 +1015,16 @@ END GROUP
 
 .reset          0x00000000bfc00000      0x198
  *(.reset)
- .reset         0x00000000bfc00000       0x18 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+ .reset         0x00000000bfc00000       0x18 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
                 0x00000000bfc00000                _reset
  *(.reset.startup)
  .reset.startup
-                0x00000000bfc00018      0x180 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+                0x00000000bfc00018      0x180 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
                 0x00000000bfc00018                _startup
 
 .bev_excpt      0x00000000bfc00380       0x10
  *(.bev_handler)
- .bev_handler   0x00000000bfc00380       0x10 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+ .bev_handler   0x00000000bfc00380       0x10 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
 
 .cache_init     0x00000000bfc004b0      0x218
  *(.cache_init)
@@ -1042,17 +1042,17 @@ END GROUP
                 0x000000009d000000       0x10
  *(.simple_tlb_refill_vector)
  .simple_tlb_refill_vector
-                0x000000009d000000       0x10 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+                0x000000009d000000       0x10 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
 
 .cache_err_excpt
                 0x000000009d000100       0x10
  *(.cache_err_vector)
  .cache_err_vector
-                0x000000009d000100       0x10 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+                0x000000009d000100       0x10 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
 
 .app_excpt      0x000000009d000180       0x10
  *(.gen_handler)
- .gen_handler   0x000000009d000180       0x10 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+ .gen_handler   0x000000009d000180       0x10 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
 
 .vectors        0x000000009d000200       0x78
                 0x000000009d000200                . = ALIGN (0x4)
@@ -2167,7 +2167,7 @@ END GROUP
  .debug_aranges
                 0x0000000000000140       0x20 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o
  .debug_aranges
-                0x0000000000000160       0x50 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+                0x0000000000000160       0x50 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
  .debug_aranges
                 0x00000000000001b0       0x20 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
  .debug_aranges
@@ -2201,7 +2201,7 @@ END GROUP
  .debug_info    0x0000000000003569      0xd94 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_LL.c.o
  .debug_info    0x00000000000042fd     0x2dea CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_PL.c.o
  .debug_info    0x00000000000070e7      0xaa2 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o
- .debug_info    0x0000000000007b89       0x22 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+ .debug_info    0x0000000000007b89       0x22 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
  .debug_info    0x0000000000007bab       0x41 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
  .debug_info    0x0000000000007bec       0x3f c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
  .debug_info    0x0000000000007c2b       0x3f c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
@@ -2224,7 +2224,7 @@ END GROUP
  .debug_abbrev  0x0000000000000acc      0x276 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_LL.c.o
  .debug_abbrev  0x0000000000000d42      0x4cc CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_PL.c.o
  .debug_abbrev  0x000000000000120e      0x2a8 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o
- .debug_abbrev  0x00000000000014b6       0x12 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+ .debug_abbrev  0x00000000000014b6       0x12 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
  .debug_abbrev  0x00000000000014c8       0x31 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
  .debug_abbrev  0x00000000000014f9       0x2e c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
  .debug_abbrev  0x0000000000001527       0x2e c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
@@ -2247,7 +2247,7 @@ END GROUP
  .debug_line    0x0000000000001a97      0x5b8 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_LL.c.o
  .debug_line    0x000000000000204f     0x153b CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_PL.c.o
  .debug_line    0x000000000000358a      0x396 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o
- .debug_line    0x0000000000003920      0x164 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+ .debug_line    0x0000000000003920      0x164 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
  .debug_line    0x0000000000003a84       0xcc c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
  .debug_line    0x0000000000003b50       0xa8 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
  .debug_line    0x0000000000003bf8       0xac c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
@@ -2292,7 +2292,7 @@ END GROUP
  .debug_str     0x0000000000002f0b      0x7da CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_LL.c.o
  .debug_str     0x00000000000036e5     0x1587 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_PL.c.o
  .debug_str     0x0000000000004c6c      0xc72 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o
- .debug_str     0x00000000000058de       0xbe C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+ .debug_str     0x00000000000058de       0xbe C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
  .debug_str     0x000000000000599c      0x37b c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
  .debug_str     0x0000000000005d17      0x355 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
  .debug_str     0x000000000000606c      0x35d c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
@@ -2352,7 +2352,7 @@ END GROUP
  .debug_ranges  0x00000000000000f0       0x68 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_LL.c.o
  .debug_ranges  0x0000000000000158      0x4d8 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/usb/usb_PL.c.o
  .debug_ranges  0x0000000000000630       0x90 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o
- .debug_ranges  0x00000000000006c0       0x48 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+ .debug_ranges  0x00000000000006c0       0x48 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
  .debug_ranges  0x0000000000000708       0x10 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
  .debug_ranges  0x0000000000000718       0x10 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-reset.o)
  .debug_ranges  0x0000000000000728       0x10 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-on-bootstrap.o)
@@ -2387,13 +2387,13 @@ END GROUP
  .gnu.attributes
                 0x00000000000000a0       0x10 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o
  .gnu.attributes
-                0x00000000000000b0       0x10 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+                0x00000000000000b0       0x10 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
  .gnu.attributes
-                0x00000000000000c0       0x10 C:\Users\ppros\AppData\Local\Temp\ccdNMy47.o
+                0x00000000000000c0       0x10 C:\Users\ppros\AppData\Local\Temp\ccpOMubK.o
  .gnu.attributes
-                0x00000000000000d0       0x10 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000000000d0       0x10 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
  .gnu.attributes
-                0x00000000000000e0       0x10 C:\Users\ppros\AppData\Local\Temp\cctEj4LK.o
+                0x00000000000000e0       0x10 C:\Users\ppros\AppData\Local\Temp\ccrM05oH.o
  .gnu.attributes
                 0x00000000000000f0       0x10 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
  .gnu.attributes
@@ -2482,72 +2482,72 @@ LOAD stack
 .__vector_offset_BF810540_data
                 0x00000000bf810540       0xe8
  .__vector_offset_BF810540_data
-                0x00000000bf810540       0xe8 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf810540       0xe8 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF81079C_data
                 0x00000000bf81079c       0x64
  .__vector_offset_BF81079C_data
-                0x00000000bf81079c       0x64 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf81079c       0x64 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF810740_data
                 0x00000000bf810740       0x50
  .__vector_offset_BF810740_data
-                0x00000000bf810740       0x50 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf810740       0x50 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF81062C_data
                 0x00000000bf81062c       0x4c
  .__vector_offset_BF81062C_data
-                0x00000000bf81062c       0x4c C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf81062c       0x4c C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF8106F4_data
                 0x00000000bf8106f4       0x24
  .__vector_offset_BF8106F4_data
-                0x00000000bf8106f4       0x24 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf8106f4       0x24 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF81071C_data
                 0x00000000bf81071c       0x18
  .__vector_offset_BF81071C_data
-                0x00000000bf81071c       0x18 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf81071c       0x18 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF81080C_data
                 0x00000000bf81080c       0x18
  .__vector_offset_BF81080C_data
-                0x00000000bf81080c       0x18 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf81080c       0x18 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF810874_data
                 0x00000000bf810874       0x18
  .__vector_offset_BF810874_data
-                0x00000000bf810874       0x18 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf810874       0x18 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF8106D8_data
                 0x00000000bf8106d8       0x14
  .__vector_offset_BF8106D8_data
-                0x00000000bf8106d8       0x14 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf8106d8       0x14 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF810858_data
                 0x00000000bf810858       0x14
  .__vector_offset_BF810858_data
-                0x00000000bf810858       0x14 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf810858       0x14 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF810830_data
                 0x00000000bf810830        0xc
  .__vector_offset_BF810830_data
-                0x00000000bf810830        0xc C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf810830        0xc C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF810840_data
                 0x00000000bf810840        0xc
  .__vector_offset_BF810840_data
-                0x00000000bf810840        0xc C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf810840        0xc C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF810850_data
                 0x00000000bf810850        0x4
  .__vector_offset_BF810850_data
-                0x00000000bf810850        0x4 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf810850        0x4 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .__vector_offset_BF810894_data
                 0x00000000bf810894        0x4
  .__vector_offset_BF810894_data
-                0x00000000bf810894        0x4 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+                0x00000000bf810894        0x4 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .COHERENTBSS$   0x00000000a0000430    0x10026
  .COHERENTBSS$  0x00000000a0000430     0x8000 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/C_/Microchip_Projects/York_pic32/york_pic32mz_uac2_osfw.X/src/drivers/dma/dma.c.o
@@ -2613,16 +2613,16 @@ LOAD stack
  .data          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
 
 .data%z19       0x0000000000000000        0x0
- .data          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\cctEj4LK.o
+ .data          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccrM05oH.o
 
 .data%z20       0x0000000000000000        0x0
- .data          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+ .data          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .data%z21       0x0000000000000000        0x0
- .data          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccdNMy47.o
+ .data          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccpOMubK.o
 
 .data%z22       0x0000000000000000        0x0
- .data          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+ .data          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
 
 .data%z23       0x0000000000000000        0x0
  .data          0x0000000000000000        0x0 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o
@@ -2715,16 +2715,16 @@ LOAD stack
  .bss           0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\pic32_software_reset.o
 
 .bss%z52        0x0000000000000000        0x0
- .bss           0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\cctEj4LK.o
+ .bss           0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccrM05oH.o
 
 .bss%z53        0x0000000000000000        0x0
- .bss           0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+ .bss           0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .bss%z54        0x0000000000000000        0x0
- .bss           0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccdNMy47.o
+ .bss           0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccpOMubK.o
 
 .bss%z55        0x0000000000000000        0x0
- .bss           0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+ .bss           0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
 
 .bss%z56        0x0000000000000000        0x0
  .bss           0x0000000000000000        0x0 CMakeFiles/york_pic32mz_uac2_osfw_default_default_XC32_compile.dir/be2919de1f0712de7722cd47436eb623/src/drivers/usb/usb_descriptors.c.o
@@ -2868,7 +2868,7 @@ LOAD stack
 .text.main_entry
                 0x000000009d000110       0x54
  .text.main_entry
-                0x000000009d000110       0x54 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+                0x000000009d000110       0x54 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
                 0x000000009d000144                __crt0_exit
 
 .text._bootstrap_exception_handler
@@ -2978,16 +2978,16 @@ LOAD stack
  .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\libpic32.a(default-bootstrap-exception-handler.o)
 
 .text%z78       0x0000000000000000        0x0
- .text          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\cctEj4LK.o
+ .text          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccrM05oH.o
 
 .text%z79       0x0000000000000000        0x0
- .text          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccAN2t5R.o
+ .text          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccYKMBy7.o
 
 .text%z80       0x0000000000000000        0x0
- .text          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccdNMy47.o
+ .text          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccpOMubK.o
 
 .text%z81       0x0000000000000000        0x0
- .text          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccqd396E.o
+ .text          0x0000000000000000        0x0 C:\Users\ppros\AppData\Local\Temp\ccWmpIYD.o
 
 .text%z82       0x0000000000000000        0x0
  .text          0x0000000000000000        0x0 c:/program files/microchip/xc32/v4.35/bin/bin/../../lib/gcc/pic32mx/8.3.1/../../../../pic32mx/lib/fpu64\software-debug-break.o
