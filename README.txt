@@ -28,3 +28,25 @@ NOTES:
 - There is an inverter on the BCLK line. There was exact alignment of the edge of the BCLK and other signals, which when used with the ES9039DAC it was seen to cause some instability in the way the DAC set the clock ratios, the inverter cerates adequate set up and hold times to avoid this. you could load a buffer instead if this suits your application.
 - This board is physically compatible with a preamplifier and sound interface, and plugs onto these boards directly. This means the pinout uses a 2mm pitch header. An alternative layout using 0.1" pitch exists which is much friendlier for parts sourcing.  
 - Use good clock oscillators, they matter.
+
+General specs:
+- USB UAC2.0 interface
+- Plugs straight into WINDOWS, LINUX and ANDROID
+- Provides Audio input and output 
+	- Both locked to the one synchronous clock domain
+	- Uses a single I2S interface
+	- Both In and Out are FICED to the same sample rate and are clocked synchronously
+	- The USB interface acts as the master
+	- Single MCLK output set to 22.5792 or 24.576MHz (you can change the clocks int he code to make these half this super easily)
+	- Single LRCLK and Bit Clock outputs
+	- Single (stereo) Serial data out and In
+	- Standard I2S audio config using the PIC32 device
+- Sample rates of:
+	- 44.1, 48, 88.2, 96, 176.4 and 192Ks/s 
+- 3.3V logic
+
+INTENT of the device
+- This is intended to be a low cost drop in for a more expensive but much more capable commercial product in my digital preamplifiers and Audio test kit. I had to build six devices for my lab, workshop and listening room and the cost motivated me to look for a more financially manageable way to do this.
+- The YORK device was tempting, but my needs are much more modest than that offers, and being a "roll your own" type I had to have a crack at adding in I2S input to the open source firmware. I don't need more than that.
+- This is not intended to be a commercial thing - it is DIY. If you want to build one for yourself then that's awesome, please make any updates freely available. 
+- If you want to buy one then there are proper options available as noted above.
