@@ -7,7 +7,7 @@
 extern "C" {
 #endif
 
-    
+
 // PP: This maps macros for each of the following defines to physical pins on the microcontroller.
 // This is all in the one place (as far as I have found) and neatly abstracts this physical to functional mapping to this place.
 // If we change the Micro, or want to add something, then this is where we need to come to do this.
@@ -17,7 +17,7 @@ extern "C" {
 //    Microcontroller targeted: PIC32MZ2048EF064H
 // B0 - PGED1   - program
 // B1 - PGEC1   - program
-// B2 - FS0     - routed to (J4 pin 3)
+// B2 - FS0     -  to (J4 pin 3)
 // B3 - FS1     - routed to (J4 pin 7)
 // B4 - LCD_RS  - used by LCD (P6 pin 4)
 // B5 - LCD_CS0 - Used by LCD (P6 pin 6)

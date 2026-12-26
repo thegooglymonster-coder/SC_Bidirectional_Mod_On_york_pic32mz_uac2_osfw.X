@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build production firmware",
+            "type": "process",
+            "command": "${env:USERPROFILE}\\.mplab\\app-finder\\apps\\make\\v4.4.1\\windows\\make.exe",
+            "args": [
+                "-B",
+                "-f",
+                "nbproject\\Makefile-default.mk",
+                "SHELL=cmd.exe",
+                ".SHELLFLAGS=/c",
+                ".build-conf"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "env": {
+                    "PATH": "C:\\Program Files\\Microchip\\MPLABX\\v6.20\\gnuBins\\GnuWin32\\bin;${env:PATH}"
+                }
+            },
+            "problemMatcher": "$gcc",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}

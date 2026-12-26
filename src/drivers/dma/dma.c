@@ -1,4 +1,5 @@
 
+/* Block-based PCM DMA support for output attenuation added: 2026-12-13. */
 #include "../../app/system.h"
 #include "dma.h"
 
@@ -15,14 +16,12 @@ static uint32_t dma_buf4_adr;
 static uint32_t dma_dsd_mute_adr;
 
 
-// data source to fifo clear
-static uint32_t dwclr __attribute__((coherent));
-
 volatile uint32_t dma_input_buffer[DMA_INPUT_BUFFER_SIZE / sizeof(uint32_t)]
     __attribute__((coherent, aligned(16)));
 volatile bool dma_input_active;
 volatile uint32_t dma_input_errors;
 volatile uint32_t dma_input_generation;
+volatile uint32_t dma_output_errors;
 static volatile uint32_t dma_input_wraps;
 #ifdef DMA_INPUT_DIAGNOSTIC_RD4
 static uint32_t dma_input_last_ptr;
@@ -42,9 +41,11 @@ void dma_init (void)
     dma_buf4_adr = KVA_TO_PA( &dmabuf[4] );
     
     DMACONbits.ON = 1;                          // Enable DMA controller
+    IEC4CLR = _IEC4_DMA0IE_MASK;
+    IFS4CLR = _IFS4_DMA0IF_MASK;
     
     /**************************************************************************/
-    /* Channel 0 config - to copy data from EP1 FIFO to dmabuf                */
+    /* Channel 0 config - PCM/DSD output                                      */
     /**************************************************************************/
     DCH0CONbits.CHAEN = 1;                      // Channel is continuously enabled, and not automatically disabled after a block transfer is complete
     DCH0ECONbits.SIRQEN = 1;                    // Enable transfer IRQ
@@ -62,36 +63,33 @@ void dma_init (void)
     DCH1ECONbits.CHSIRQ = _SPI1_TX_VECTOR;      // Channel Transfer Start IRQ
     DCH1ECONbits.SIRQEN = 1;                    // Enable transfer IRQ
 
-    /**************************************************************************/
-    /* Channel 7 config - to cleare fifo buf                                  */
-    /**************************************************************************/
-    dwclr = 0;
-    DCH7SSA = KVA_TO_PA( &dwclr );              // Source data start address
-    DCH7SSIZ = 4;                               // Source size
-    DCH7CONbits.CHAEN = 1;                      // Channel is continuously enabled, and not automatically disabled after a block transfer is complete 
-    DCH7ECONbits.SIRQEN = 1;                    // Enable transfer IRQ
 }
 
 /*
  * dma_output_2ch_start()
  */
-void dma_output_2ch_start (const uint16_t size)
+void dma_output_2ch_start (void)
 {
-    // Config channel to stereo output
-    DCH0SSIZ = size;                        // Source size
-    DCH0DSA = dma_spi1_adr;                 // Destination address (I2S FIFO buffer)
-    DCH0DSIZ = 4;                           // Destination size ( buf data size 4 bytes * 8 channels = 32 bytes )
-    DCH0CSIZ = 8;                           // Cell data size: channel audio data size (4 bytes)
-    DCH0ECONbits.CHSIRQ = _SPI1_TX_VECTOR;  // Channel Transfer Start IRQ    
+    DCH0CONbits.CHAEN = 0;
+    DCH0CONbits.CHPRI = 0x3;                    // Highest priority so USB DMA traffic cannot starve the I2S FIFO
+    DCH0DSA = dma_spi1_adr;
+    DCH0DSIZ = 4;
+    DCH0CSIZ = 8;
+    DCH0ECONbits.CHSIRQ = _SPI1_TX_VECTOR;
+    DCH0ECONbits.SIRQEN = 1;
+    DCH0INTCLR = 0xffu;
+    DCH0INTSET = _DCH0INT_CHBCIE_MASK;
+    IPC33CLR = _IPC33_DMA0IP_MASK;
+    IPC33SET = 5u << _IPC33_DMA0IP_POSITION;
+    IFS4CLR = _IFS4_DMA0IF_MASK;
+    IEC4SET = _IEC4_DMA0IE_MASK;
+}
 
-    // Config fifo clear
-    DCH7DSIZ = size;                        // Destination size ( buf data size 4 bytes * 8 channels = 32 bytes )
-    DCH7CSIZ = 8;                          // Cell data size: channel audio data size (4 bytes)
-    DCH7ECONbits.CHSIRQ = _SPI1_TX_VECTOR;  // Channel Transfer Start IRQ   
-
-    // Enable DMA channel
-    DCH0CONbits.CHEN = 1;
-    DCH7CONbits.CHEN = 1;
+void dma_output_2ch_block_start (const int32_t *buffer, const uint16_t size)
+{
+    DCH0SSA = KVA_TO_PA(buffer);
+    DCH0SSIZ = size;
+    DCH0CONSET = _DCH0CON_CHEN_MASK;
 }
 
 /*
@@ -99,6 +97,11 @@ void dma_output_2ch_start (const uint16_t size)
  */
 void dma_output_dsd_start (const uint16_t size)
 {
+    IEC4CLR = _IEC4_DMA0IE_MASK;
+    DCH0INTCLR = _DCH0INT_CHBCIE_MASK;
+    IFS4CLR = _IFS4_DMA0IF_MASK;
+    DCH0CONbits.CHAEN = 1;
+
     // Config channel to copy stereo DoP sample
     DCH0SSIZ = size;                            // Source size
     DCH0DSA = dma_buf0_adr;                     // Destination address (I2S FIFO buffer)
@@ -129,6 +132,10 @@ void dma_output_dsd_start (const uint16_t size)
  */
 void dma_output_stop (void)
 {
+    IEC4CLR = _IEC4_DMA0IE_MASK;
+    DCH0INTCLR = _DCH0INT_CHBCIE_MASK;
+    IFS4CLR = _IFS4_DMA0IF_MASK;
+
     if (DCH0CONbits.CHEN)
         DCH0ECONbits.CABORT = 1;
 
@@ -144,15 +151,11 @@ void dma_output_stop (void)
     if (DCH4CONbits.CHEN)
         DCH4ECONbits.CABORT = 1;
 
-    if (DCH7CONbits.CHEN)
-        DCH7ECONbits.CABORT = 1;
-        
     while (DCH0CONbits.CHBUSY);
     while (DCH1CONbits.CHBUSY);
     while (DCH2CONbits.CHBUSY);
     while (DCH3CONbits.CHBUSY);
     while (DCH4CONbits.CHBUSY);
-    while (DCH7CONbits.CHBUSY);
 }
 
 /*
@@ -160,10 +163,15 @@ void dma_output_stop (void)
  */
 void dma_output_dsd_mute (void)
 {
+    IEC4CLR = _IEC4_DMA0IE_MASK;
+    DCH0INTCLR = _DCH0INT_CHBCIE_MASK;
+    IFS4CLR = _IFS4_DMA0IF_MASK;
+
     // Break copy samples from FIFO byffer
     DCH0ECONbits.CABORT = 1;
     DCH1ECONbits.CABORT = 1;
     DCH3ECONbits.CABORT = 1;
+    while (DCH0CONbits.CHBUSY);
     while (DCH3CONbits.CHBUSY);
     
     // Switch source addresses to mute data
@@ -230,19 +238,19 @@ uint64_t dma_input_produced_bytes(void)
     uint32_t wraps, ptr, pending;
     /* A completed block may be pending before its interrupt updates the count. */
     do {
-        wraps = dma_input_wraps;
-        ptr = DCH5DPTR;
+        wraps = dma_input_wraps;    // Completed buffer laps counted by ISR
+        ptr = DCH5DPTR;             // DMA's current position in the buffer
         pending = DCH5INT & _DCH5INT_CHBCIF_MASK;
         if (pending)
-            ptr = DCH5DPTR;
-    } while (wraps != dma_input_wraps);
+            ptr = DCH5DPTR;         // Re-read position after the wrap
+    } while (wraps != dma_input_wraps); // Retry if ISR updated count mid-read
 
     if (pending) {
-        wraps++;
+        wraps++;                    // Account for the pending wrap
         if (ptr == DMA_INPUT_BUFFER_SIZE)
-            ptr = 0;
+            ptr = 0;               // Wrap the pointer if it reached the buffer size
     }
-    return (uint64_t)wraps * DMA_INPUT_BUFFER_SIZE + ptr;
+    return (uint64_t)wraps * DMA_INPUT_BUFFER_SIZE + ptr;   // Total bytes produced including wraps and current pointer
 }
 
 void __ISR(_DMA5_VECTOR, ipl4AUTO) DMA5_Interrupt(void)

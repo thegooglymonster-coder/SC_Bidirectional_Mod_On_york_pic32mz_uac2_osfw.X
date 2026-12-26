@@ -18,7 +18,7 @@ extern "C" {
 #include <xc.h>
 
 /* Temporarily use the unconnected DAC mute pin for SPI1 RX DMA diagnostics. */
-#define DMA_INPUT_DIAGNOSTIC_RD4
+// #define DMA_INPUT_DIAGNOSTIC_RD4
 
 /*******************************************
  * Project libriares

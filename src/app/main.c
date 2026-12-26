@@ -1,7 +1,8 @@
 /* York PIC32MZ UAC2.0 Firmware                */
 /* Author: Dortonyan (Aliaksei Fisko)     */
 /* Author: eclipsevl (Vladislav Knyazkov) */
-/* Author: hacking into this Phil Prosser */
+/* Author: hacking into this Phil Prosser - noting there was little to change at this level */
+/* 2026-12-26 Commit V1.0 as it all seems pretty stable on PC and hardware*/
 
 
 #include "system.h"
@@ -42,23 +43,12 @@ void main (void)
     //PP sets PLL and clock multipliers.  Also sets sysFrequHz to final value once PLL is all set up.
     sys_performance_set(eSYSCLK_SPEED_HIGH);
         
-    
-    
-//    do 
-//   {
-//        LED_ON();
-//    tmr_23_mS_set(100); 
-//
-//        LED_OFF();
-//    tmr_23_mS_set(100); 
-//    }
-//    while(1);
-    
-    
-    
-    
+       
     
     // Main Loop
+    // PP looks at the flags in systemTasks to see if anyting has been set.
+    // PP These are set by the function USB_interrupt_handler or similar USB event handling functions.
+    // PP if stuff to do, then go deal with it in usb_PL_tasks(), else wait.
     while (true)
     {
         if (_System_Task_Get() == 0)   // If no more system tasks

@@ -1,7 +1,18 @@
+/* PCM output attenuation helpers added: 2026-12-13. */
 #ifndef _USB_PL_H_    /* Guard against multiple inclusion */
 #define _USB_PL_H_
 
+#include <stdbool.h>
+#include <stddef.h>
+#include <stdint.h>
+#include <string.h>
+
 #include "usb_chapter_9.h"
+
+#define USB_PL_VOLUME_MIN_DB256  (-15360)
+#define USB_PL_VOLUME_MAX_DB256  0
+#define USB_PL_VOLUME_STEP_DB256 128
+#define USB_PL_VOLUME_STEP_COUNT 121u
 
 
 /* Provide C++ Compatibility */
@@ -112,6 +123,155 @@ typedef enum{
     USB_SFREQ_768k,
     USB_FREQ_NUM
 }eUSB_SAMPLING_FREQ;
+
+/* gain_q15 must be between 0 (silence) and 32768 (unity). */
+// PP this inline code makes the multiplication of the audio sample by the gain in Q15 format, effectively attenuating or amplifying the sample.
+static inline int32_t usb_PL_OutputAttenuateSample(int32_t sample, uint16_t gain_q15)
+{
+    return (int32_t)(((int64_t)sample * gain_q15) / 32768);
+}
+
+static inline bool usb_PL_OutputVolumeChannelIsValid(uint8_t channel)
+{
+    return channel <= 2u;
+}
+
+static inline bool usb_PL_OutputCombineGainsQ15(uint16_t first_gain_q15,
+                                                uint16_t second_gain_q15,
+                                                uint16_t *combined_gain_q15)
+{
+    if (first_gain_q15 > 32768u || second_gain_q15 > 32768u ||
+        combined_gain_q15 == NULL)
+        return false;
+
+    uint32_t product = (uint32_t)first_gain_q15 * second_gain_q15;
+    *combined_gain_q15 = (uint16_t)((product + 16384u) / 32768u);
+    return true;
+}
+
+static inline bool usb_PL_OutputVolumeDb256ToGainQ15(int16_t requested_db256,
+                                                     int16_t *applied_db256,
+                                                     uint16_t *gain_q15)
+{
+    static const uint16_t gains_q15[USB_PL_VOLUME_STEP_COUNT] = {
+        32768, 30935, 29205, 27571, 26029, 24573, 23198, 21900,
+        20675, 19519, 18427, 17396, 16423, 15504, 14637, 13818,
+        13045, 12315, 11627, 10976, 10362, 9783, 9235, 8719,
+        8231, 7771, 7336, 6925, 6538, 6172, 5827, 5501,
+        5193, 4903, 4629, 4370, 4125, 3894, 3677, 3471,
+        3277, 3093, 2920, 2757, 2603, 2457, 2320, 2190,
+        2068, 1952, 1843, 1740, 1642, 1550, 1464, 1382,
+        1305, 1232, 1163, 1098, 1036, 978, 924, 872,
+        823, 777, 734, 693, 654, 617, 583, 550,
+        519, 490, 463, 437, 413, 389, 368, 347,
+        328, 309, 292, 276, 260, 246, 232, 219,
+        207, 195, 184, 174, 164, 155, 146, 138,
+        130, 123, 116, 110, 104, 98, 92, 87,
+        82, 78, 73, 69, 65, 62, 58, 55,
+        52, 49, 46, 44, 41, 39, 37, 35,
+        33
+    };
+
+    if (requested_db256 < USB_PL_VOLUME_MIN_DB256 ||
+        requested_db256 > USB_PL_VOLUME_MAX_DB256 ||
+        applied_db256 == NULL || gain_q15 == NULL)
+        return false;
+
+    uint16_t steps = (uint16_t)((-((int32_t)requested_db256) +
+                                 USB_PL_VOLUME_STEP_DB256 / 2) /
+                                USB_PL_VOLUME_STEP_DB256);
+    if (steps >= USB_PL_VOLUME_STEP_COUNT)
+        steps = USB_PL_VOLUME_STEP_COUNT - 1u;
+
+    *applied_db256 = (int16_t)(-(int32_t)steps * USB_PL_VOLUME_STEP_DB256);
+    *gain_q15 = gains_q15[steps];
+    return true;
+}
+
+//PP this code applies the left and right gains to the input stereo PCM samples and writes the attenuated samples to the destination buffer.
+static inline bool usb_PL_OutputAttenuateStereoPcm(const int32_t *source,
+                                                   int32_t *destination,
+                                                   size_t frame_count,
+                                                   uint16_t left_gain_q15,
+                                                   uint16_t right_gain_q15)
+{
+    if (left_gain_q15 > 32768u || right_gain_q15 > 32768u ||
+        (frame_count != 0u && (source == NULL || destination == NULL)))
+        return false;
+
+    for (size_t frame = 0; frame < frame_count; frame++) {
+        destination[frame * 2u] =
+            usb_PL_OutputAttenuateSample(source[frame * 2u], left_gain_q15);
+        destination[frame * 2u + 1u] =
+            usb_PL_OutputAttenuateSample(source[frame * 2u + 1u], right_gain_q15);
+    }
+
+    return true;
+}
+
+static inline bool usb_PL_OutputAttenuateStereoPcmRing(const int32_t *source_ring,
+                                                       size_t ring_frame_count,
+                                                       size_t start_frame,
+                                                       size_t packet_frame_count,
+                                                       int32_t *destination,
+                                                       uint16_t left_gain_q15,
+                                                       uint16_t right_gain_q15)
+{
+    //PP this code applies the left and right gains to the input stereo PCM samples from a ring buffer and writes the attenuated samples to the destination buffer.
+    //PP strarts with a bunch of error and boundary checks to ensure valid input parameters.
+    if (left_gain_q15 > 32768u || right_gain_q15 > 32768u ||
+        ring_frame_count == 0u || start_frame >= ring_frame_count ||
+        packet_frame_count > ring_frame_count ||
+        (packet_frame_count != 0u &&
+         (source_ring == NULL || destination == NULL)))
+        return false;
+    if (packet_frame_count == 0u)
+        return true;
+
+    size_t first_frame_count = ring_frame_count - start_frame;
+    if (first_frame_count > packet_frame_count)
+        first_frame_count = packet_frame_count;
+
+        //PP apply the attenuation to the first segment of the ring buffer.
+    if (!usb_PL_OutputAttenuateStereoPcm(source_ring + start_frame * 2u,
+                                         destination,
+                                         first_frame_count,
+                                         left_gain_q15,
+                                         right_gain_q15))
+        return false;
+
+        //PP now handle the wrapped-around segment of the ring buffer if necessary.
+    size_t wrapped_frame_count = packet_frame_count - first_frame_count;
+    return wrapped_frame_count == 0u ||
+           usb_PL_OutputAttenuateStereoPcm(source_ring,
+                                           destination + first_frame_count * 2u,
+                                           wrapped_frame_count,
+                                           left_gain_q15,
+                                           right_gain_q15);
+}
+
+static inline bool usb_PL_ClearRingBytes(uint8_t *ring,
+                                         size_t ring_byte_count,
+                                         size_t start_byte,
+                                         size_t clear_byte_count)
+{
+    if (ring_byte_count == 0u || start_byte >= ring_byte_count ||
+        clear_byte_count > ring_byte_count ||
+        (clear_byte_count != 0u && ring == NULL))
+        return false;
+    if (clear_byte_count == 0u)
+        return true;
+
+    size_t first_byte_count = ring_byte_count - start_byte;
+    if (first_byte_count > clear_byte_count)
+        first_byte_count = clear_byte_count;
+    memset(ring + start_byte, 0, first_byte_count);
+
+    size_t wrapped_byte_count = clear_byte_count - first_byte_count;
+    if (wrapped_byte_count != 0u)
+        memset(ring, 0, wrapped_byte_count);
+    return true;
+}
 
 static inline bool usb_PL_SamplingFreqAllowed(uint32_t rate,
                                               eUSB_SAMPLING_FREQ current,

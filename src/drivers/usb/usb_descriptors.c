@@ -10,11 +10,11 @@
  *  String descriptors.
  *************************************/
 char* s_string1 = "VK Audio";
-char* s_string2 = "SC - Bidiretional Open Source Composite Device";
+char* s_string2 = "SC - Bidiretional Open Source Composite Device.";
 char* s_string3 = "0100";
 char* s_string4 = "Configuration";
-char* s_string5 = "SC Bidirectional Open Source USB Audio 1.0";
-char* s_string6 = "SC Bidirectional Open Source USB Audio 1.0";
+char* s_string5 = "SC Bidirectional Open Source USB Audio 1.1";
+char* s_string6 = "SC Bidirectional Open Source USB Audio 1.1";
 char* s_string7 = "Audio Interface Description";
 
 
@@ -173,7 +173,7 @@ static const uint8_t ConfigurationDescriptor[] __attribute__ ((aligned (4))) =
      * descriptor indicates the type of interface and the number of corresponding endpoints */
     0x09,                                           /* bLength */
     USB_DESC_TYPE_CONFIGURATION,                    /* bDescriptorType */
-    0xDA, 0x00,                                     /* wTotalLength */
+    0xEC, 0x00,                                     /* wTotalLength */
     0x03,                                           /* bNumInterfaces: Control, OUT, IN */
     0x01,                                           /* bConfigurationValue */
     USBD_IDX_CONFIG_STR,                            /* iConfiguration */
@@ -213,10 +213,9 @@ static const uint8_t ConfigurationDescriptor[] __attribute__ ((aligned (4))) =
     USB_AUDIO_V2_HEADER,                    /* bDescriptorSubtype */
     0x00,0x02,          /* 2.00 */          /* bcdADC */
     USB_AUDIO_V2_DESKTOP_SPEAKER,                    /* bCategory */
-    0x4B,0x00,                              /* wTotalLength */
+    0x5D,0x00,                              /* wTotalLength */
     0x00,                                   /* bmControls */
     /* 09 byte */
-
     /* AudioControl Interface Descriptor
      * Shared clock source for playback and capture */
     0x08,                                   /* bLength */
@@ -245,16 +244,27 @@ static const uint8_t ConfigurationDescriptor[] __attribute__ ((aligned (4))) =
     0x00,                                   /* iTerminal - USBH Out */
     /* 17 byte */
 
-    
+    /* Feature Unit for USB playback per-channel volume */
+    0x12,                                   /* bLength */
+    USB_AUDIO_V2_CS_INTERFACE,              /* bDescriptorType */
+    USB_AUDIO_V2_FEATURE_UNIT,              /* bDescriptorSubtype */
+    AUDIO_FEATURE_UNIT_OUTPUT,              /* bUnitID */
+    AUDIO_IN_TERMINAL_OUTPUT,               /* bSourceID */
+    0x08,0x00,0x00,0x00,                    /* Master volume: host programmable */
+    0x08,0x00,0x00,0x00,                    /* Channel 1 volume: host programmable */
+    0x08,0x00,0x00,0x00,                    /* Channel 2 volume: host programmable */
+    0x00,                                   /* iFeature */
+    /* 18 byte */
+
     /* AudioControl Interface Descriptor
      * USB Output Terminal for OUTPUT Descriptor */
     0x0C,                                   /* bLength */
     USB_AUDIO_V2_CS_INTERFACE,              /* bDescriptorType */
     USB_AUDIO_V2_OUTPUT_TERMINAL,           /* bDescriptorSubtype */
     AUDIO_OUT_TERMINAL_OUTPUT,              /* bTerminalID */
-    0x02,0x06,                              /* wTerminalType - A generic digital audio interface */
+    0x01,0x03,                              /* wTerminalType - Speaker */
     0x00,                                   /* bAssocTerminal */
-    AUDIO_IN_TERMINAL_OUTPUT,               /* bSourceID */
+    AUDIO_FEATURE_UNIT_OUTPUT,              /* bSourceID */
     AUDIO_SCLOCK_TERMINAL_OUTPUT,           /* bCSourceID */
     0x00,0x00,                              /* bmControls - 0x0003 Copy Protect Control (read/write) */
     0x00,                                   /* iTerminal - USBD In */
